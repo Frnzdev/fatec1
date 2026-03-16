@@ -15,4 +15,10 @@ public class Empregado{
     public void setIdade (int idade){
         this.idade = idade;
     }
+
+    public void aumentarIdade(int idade){
+        int novaIdade = this.idade += idade;
+        System.out.println(novaIdade);
+        }
+
 }
